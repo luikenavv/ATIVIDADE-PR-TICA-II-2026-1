@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f7f9f9; 
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Layout Geral */
+.container {
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+    gap: 20px;
+}
+
+/* Barra de Navegação Lateral */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px 10px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #0f1419;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.nav-item:hover {
+    opacity: 0.7;
+}
+
+.nav-item .material-symbols-outlined {
+    font-size: 32px;
+}
+
+.icon-blue {
+    color: #1d9bf0;
+}
+
+.icon-fill {
+    font-variation-settings: 'FILL' 1;
+}
+
+/* Área de Conteúdo Principal */
+.main-content {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px 40px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.03);
+}
+
+/* Cabeçalho do Perfil */
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.name, .post-name {
+    font-weight: bold;
+    font-size: 16px;
+    color: #0f1419;
+}
+
+.username, .post-username {
+    color: #536471;
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+/* Botões Padrão */
+.btn-black {
+    background-color: #0f1419;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-black:hover {
+    background-color: #272c30;
+}
+
+/* Formulário de Postagem */
+.post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.post-input {
+    width: 100%;
+    padding: 18px 15px;
+    border: 1px solid #eff3f4;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.post-input::placeholder {
+    color: #536471;
+}
+
+.btn-post {
+    align-self: flex-start;
+}
+
+/* Feed e Postagens Individuais */
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post-block {
+    border: 1px solid #eff3f4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.avatar-small {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-content {
+    display: block;
+    margin-bottom: 15px;
+    color: #0f1419;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* Curtidas e Comentários */
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #536471;
+    font-size: 13px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #536471;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.action-btn label {
+    cursor: pointer;
+}
+
+.action-btn .material-symbols-outlined {
+    font-size: 18px;
+}
+
+.icon-heart {
+    color: #f91880; /* Cor rosa/vermelha da curtida */
+    font-variation-settings: 'FILL' 1;
+}
+
+.dot {
+    color: #cfd9de;
+}
